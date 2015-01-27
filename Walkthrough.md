@@ -71,7 +71,7 @@ The user types their cloud name and clicks the "Continue" button. A cookie can b
 
 ***
 
-**Step 3:** After clicking the "Continue" button, the XDI Connect Service discovers the user's XDI Auth Service. This is the component of the user's XDI Cloud responsible for processing XDI connection requests.
+**Step 3:** After clicking the "Continue" button, the XDI Connect Service discovers the user's XDI Auth Service. This is the component of the user's XDI Cloud responsible for processing XDI connection invitations.
 
 [![](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_3.png)](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_3.png)
 
