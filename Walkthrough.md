@@ -99,7 +99,7 @@ Note that this demo does not show certain advanced features of XDI, such as opti
 
 ***
 
-**Step 6:** Assuming the user approves, the XDI connection invitation is sent to their XDI Cloud. An XDI connection request is creates based on the XDI connection invitation. The XDI connection request is sent to the AA's XDI Cloud, where a new XDI link contract is instantiated, based on the XDI link contract template.
+**Step 6:** Assuming the user approves, the XDI connection invitation is sent to their XDI Cloud. An XDI connection request is created based on the XDI connection invitation. The XDI connection request is sent to the AA's XDI Cloud, where a new XDI link contract is instantiated, based on the XDI link contract template.
 
 [![](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_6.png)](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_6.png)
 
