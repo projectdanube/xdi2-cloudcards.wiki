@@ -89,42 +89,53 @@ The user types their password and clicks the "Continue" button. Additional authe
 
 ***
 
-**Step 5:** After clicking the "Continue" button, the XDI Auth Service examines the XDI connection request and retrieves the XDI link contract template it references.
+**Step 5:** After clicking the "Continue" button, the XDI Auth Service examines the XDI connection invitation and retrieves the XDI link contract template it references.
 
 [![](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_5.png)](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_5.png)
 
-The details of the XDI connection request are presented to the user, who is asked to approve or reject it.
+The details of the XDI connection invitation are presented to the user, who is asked to approve or reject it. An arrow on the screen indicates that personal data will flow from the AA's Cloud Card to the user (RA).
 
 Note that this demo does not show certain advanced features of XDI, such as optional permissions or usage policies.
 
 ***
 
-**Step 6:** Assuming the user approves, the XDI connection request is sent to their XDI Cloud, where a new XDI link contract is instantiated, based on the XDI link contract template.
+**Step 6:** Assuming the user approves, the XDI connection invitation is sent to their XDI Cloud. An XDI connection request is creates based on the XDI connection invitation. The XDI connection request is sent to the AA's XDI Cloud, where a new XDI link contract is instantiated, based on the XDI link contract template.
 
 [![](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_6.png)](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_6.png)
 
-A confirmation page is displayed. The confirmation page has a "Return to +acmenews Website" button, which contains an XDI connection result. The purpose of the XDI connection result is to return to the RA the address of the new link contract instance. The user's XDI cloud number is also part of the XDI connection result.
+Note that once the XDI connection request arrives at the AA's XDI Cloud, it may be automatically approved, automatically rejected, or "deferred" until the AA reviews and approve or reject it. In this walkthrough, it is assumed that the XDI connection request is automatically approved.
 
-The user clicks the "Return to +acmenews Website" button.
+A confirmation page is displayed. The confirmation page has a "Return to Cloud Card" button, which contains an XDI connection result. The purpose of the XDI connection result is to return to the AA's Cloud Card the address of the new link contract instance. The entire Cloud Card including private data is also part of the XDI connection result.
 
-The XDI connection result embedded in the "Return to +acmenews Website" button:
+The user clicks the "Return to Cloud Card" button.
 
-	/$is$ref/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}/#/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5)[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login$do
+The XDI connection result embedded in the "Return to Cloud Card" button:
+
+	+danubeclouds#forever{$do}/#/([=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)+danubeclouds#forever$do
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97/$is$ref/=andrepm
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$card]!:uuid:88b6c8ea-3976-42f8-96c3-253039005911$public<#description>&/&/"This is my professional card"
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$card]!:uuid:88b6c8ea-3976-42f8-96c3-253039005911$public<#tag>&/&/"work"
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$card]!:uuid:88b6c8ea-3976-42f8-96c3-253039005911$public<#phone>&/&/"+351129889382"
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$card]!:uuid:88b6c8ea-3976-42f8-96c3-253039005911$public<#connect><#button>&/&/"....."
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$card]!:uuid:88b6c8ea-3976-42f8-96c3-253039005911$public<#last><#name>&/&/"Martins"
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$card]!:uuid:88b6c8ea-3976-42f8-96c3-253039005911$public<#background><#image>&/&/"....."
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$card]!:uuid:88b6c8ea-3976-42f8-96c3-253039005911$public<#first><#name>&/&/"Andre"
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$card]!:uuid:88b6c8ea-3976-42f8-96c3-253039005911$private<#email>&/&/"andre@danubeclouds.com"
+
 
 ***
 
-**Step 7:** After clicking the "Return to +acmenews Website" button, the XDI connection result is submitted to the RA's website.
+**Step 7:** After clicking the "Return to Cloud Card" button, the XDI connection result is submitted to the AA's Cloud Card.
 
 [![](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_7.png)](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_7.png)
 
-The RA examines and validates the XDI connection result. It contains the address of the new XDI link contract. It also contains the user's XDI cloud number, which the RA can use to establish a login session.
+The AA's Cloud Card examines and validates the XDI connection result. It contains the address of the new XDI link contract. It also contains the entire Cloud Card including private data, which is displayed on the screen.
 
-A confirmation page is displayed. This constitutes the end of the XDI Connect flow.
+This constitutes the end of the XDI Connect flow.
 
 ***
 
-**Step 8:** After completing the XDI Connect flow, the user may log in to their [Cloud Manager](https://cloud-manager.xdi2.org/) and view the XDI link contract that has been instantiated.
+**Step 8:** After completing the XDI Connect flow, the AA may log in to their [Cloud Manager](https://cloud-manager.xdi2.org/) and view the XDI link contract that has been instantiated.
 
 [![](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_8.png)](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_8.png)
 
