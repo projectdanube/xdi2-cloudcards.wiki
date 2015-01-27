@@ -9,7 +9,7 @@ This web application displays XDI Cloud Cards, which may include public and/or p
 
 ## Walkthrough
 
-**Step 1:** The user (RA) views the AA's Cloud Card in their browser.
+**Step 1:** The user (RA) views the AA's Cloud Card in their browser. Only public data is displayed.
 
 [![](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_1.png)](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_1.png)
 
