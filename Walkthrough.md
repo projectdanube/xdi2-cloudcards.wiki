@@ -11,7 +11,7 @@ This web application displays XDI Cloud Cards, which may include public or priva
 
 **Step 1:** The user (AA) views the RA's website in their browser.
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_1.png)
 
 The website has an "XDI Connect" button, which contains an XDI connection request. The purpose of the XDI connection request is to ask the AA to establish a new XDI link contract in their XDI Cloud. The XDI connection request also asks for the AA's XDI cloud number.
 
@@ -54,7 +54,7 @@ XDI link contract template:
 
 **Step 2:** After clicking the "XDI Connect" button, the XDI connection request is submitted to the XDI Connect Service.
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_2.png)
 
 The sole purpose of this service is to find the user's XDI Auth Service. This intermediate step is necessary because XDI cloud names and cloud numbers are abstract identifiers that rely on a Discovery Service.
 
@@ -66,7 +66,7 @@ The user types their cloud name and clicks the "Continue" button. A cookie can b
 
 **Step 3:** After clicking the "Continue" button, the XDI Connect Service discovers the user's XDI Auth Service. This is the component of the user's XDI Cloud responsible for processing XDI connection requests.
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_3.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_3.png)
 
 The user clicks the "Continue to your Personal Cloud" button. Note that in a production environment, steps 2 and 3 can be combined for better user experience.
 
@@ -74,7 +74,7 @@ The user clicks the "Continue to your Personal Cloud" button. Note that in a pro
 
 **Step 4:** After clicking the "Continue to your Personal Cloud" button, the XDI connection request is submitted to the user's XDI Auth Service.
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_4.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_4.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_4.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_4.png)
 
 At this point, the user is asked to authenticate to their XDI Auth Service, before the XDI connection request can be processed.
 
@@ -84,7 +84,7 @@ The user types their password and clicks the "Continue" button. Additional authe
 
 **Step 5:** After clicking the "Continue" button, the XDI Auth Service examines the XDI connection request and retrieves the XDI link contract template it references.
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_5.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_5.png)
 
 The details of the XDI connection request are presented to the user, who is asked to approve or reject it.
 
@@ -94,7 +94,7 @@ Note that this demo does not show certain advanced features of XDI, such as opti
 
 **Step 6:** Assuming the user approves, the XDI connection request is sent to their XDI Cloud, where a new XDI link contract is instantiated, based on the XDI link contract template.
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_6.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_6.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_6.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_6.png)
 
 A confirmation page is displayed. The confirmation page has a "Return to +acmenews Website" button, which contains an XDI connection result. The purpose of the XDI connection result is to return to the RA the address of the new link contract instance. The user's XDI cloud number is also part of the XDI connection result.
 
@@ -109,7 +109,7 @@ The XDI connection result embedded in the "Return to +acmenews Website" button:
 
 **Step 7:** After clicking the "Return to +acmenews Website" button, the XDI connection result is submitted to the RA's website.
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_7.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_7.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_7.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_7.png)
 
 The RA examines and validates the XDI connection result. It contains the address of the new XDI link contract. It also contains the user's XDI cloud number, which the RA can use to establish a login session.
 
@@ -119,7 +119,7 @@ A confirmation page is displayed. This constitutes the end of the XDI Connect fl
 
 **Step 8:** After completing the XDI Connect flow, the user may log in to their [Cloud Manager](https://cloud-manager.xdi2.org/) and view the XDI link contract that has been instantiated.
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_8.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_8.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_8.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_cloudcards_8.png)
 
 ## Sequence Diagram
 
