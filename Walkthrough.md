@@ -9,36 +9,41 @@ This web application displays XDI Cloud Cards, which may include public or priva
 
 ## Walkthrough
 
-**Step 1:** The user (AA) views the RA's website in their browser.
+**Step 1:** The user (RA) views the AA's Cloud Card in their browser.
 
 [![](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_1.png)](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_1.png)
 
-The website has an "XDI Connect" button, which contains an XDI connection request. The purpose of the XDI connection request is to ask the AA to establish a new XDI link contract in their XDI Cloud. The XDI connection request also asks for the AA's XDI cloud number.
+The Cloud Card has an "XDI Connect" button, which contains an XDI connection invitation. The purpose of the XDI connection invitation is to invite the RA to send a connection request to the AA, in order to ask the AA to establish a new XDI link contract in the AA's XDI Cloud. The XDI connection invitation also invites the RA to request the entire Cloud Card including private data.
 
 The user clicks the "XDI Connect" button.
 
-The XDI connection request embedded in the "XDI Connect" button:
+The XDI connection invitation embedded in the "XDI Connect" button:
 
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0/$is()/({$to})
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0/$do/({$to}/[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa)[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa#community$do
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0$do/$do{}/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0<#return><$uri>&/&/"https://acmenews.projectdanube.org/acmenews-return"
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0<$sig>&/&/"....."
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0<$sig>/$is#/$sha$256$rsa$2048
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1/$is()/({$to})
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1/$do/({$to}/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5)[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login$do
-	([+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1$do/$get)/$is$ref/{}
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<#return><$uri>&/&/"https://acmenews.projectdanube.org/acmenews-return"
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<$sig>/$is#/$sha$256$rsa$2048
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<$sig>&/&/"....."
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@0/$is()/({$to})
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@0/$do/({$to}/[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa)[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa#community$do
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@0/$is$do/([=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97/[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa)[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa#community$do
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@0$do/$do$is{}/+danubeclouds#forever{$do}
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@0{$card}/$is/[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$card]!:uuid:88b6c8ea-3976-42f8-96c3-253039005911
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@0<#return><$uri>&/&/"https://cloud-cards.xdi2.org/PROD/%5B%3D%5D%21%3Auuid%3A37d37c44-5551-46f3-9264-e4dd2ebbbf97%5B%24card%5D%21%3Auuid%3A88b6c8ea-3976-42f8-96c3-253039005911"
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@0<$sig>&/&/"....."
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@0<$sig>/$is#/$sha$256$rsa$2048
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@1/$is()/({$to})
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@1/$do/({$to}/[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa)[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa#community$do
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@1/$is$do/([=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97/{$to})+danubeclouds#forever$do
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@1$do/$get$is/[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$card]!:uuid:88b6c8ea-3976-42f8-96c3-253039005911
+	([=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@1$do/$get$is)[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97/$is$ref/{}
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@1$get<$deref>&/&/true
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@1<#return><$uri>&/&/"https://cloud-cards.xdi2.org/PROD/%5B%3D%5D%21%3Auuid%3A37d37c44-5551-46f3-9264-e4dd2ebbbf97%5B%24card%5D%21%3Auuid%3A88b6c8ea-3976-42f8-96c3-253039005911"
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@1<$sig>&/&/"....."
+	[=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97[$msg]@1<$sig>/$is#/$sha$256$rsa$2048
 
-Return URI of the RA:
+Return URI of the AA:
 
-	https://acmenews.projectdanube.org/acmenews-return
+	https://cloud-cards.xdi2.org/PROD/%5B%3D%5D%21%3Auuid%3A37d37c44-5551-46f3-9264-e4dd2ebbbf97%5B%24card%5D%21%3Auuid%3A88b6c8ea-3976-42f8-96c3-253039005911
 
 Address of the XDI link contract template:
 
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}
+	[+]!:uuid:02f30164-997d-4184-b949-5ca1ab1eda7a#forever{$do}
 
 Address of the XDI community link contract:
 
@@ -46,13 +51,11 @@ Address of the XDI community link contract:
 
 XDI link contract template:
 
-	([+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}/$get)/$is$ref/{}
-	([+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}$if$and/$true){$from}/$is/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5
-	([+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}$if$and/$true){$msg}<$sig><$valid>&/&/true
+	[+]!:uuid:02f30164-997d-4184-b949-5ca1ab1eda7a#forever{$do}/$get/{$card}
 
 ***
 
-**Step 2:** After clicking the "XDI Connect" button, the XDI connection request is submitted to the XDI Connect Service.
+**Step 2:** After clicking the "XDI Connect" button, the XDI connection invitation is submitted to the XDI Connect Service.
 
 [![](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_2.png)](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_2.png)
 
@@ -72,11 +75,11 @@ The user clicks the "Continue to your Personal Cloud" button. Note that in a pro
 
 ***
 
-**Step 4:** After clicking the "Continue to your Personal Cloud" button, the XDI connection request is submitted to the user's XDI Auth Service.
+**Step 4:** After clicking the "Continue to your Personal Cloud" button, the XDI connection invitation is submitted to the user's XDI Auth Service.
 
 [![](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_4.png)](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_4.png)
 
-At this point, the user is asked to authenticate to their XDI Auth Service, before the XDI connection request can be processed.
+At this point, the user is asked to authenticate to their XDI Auth Service, before the XDI connection invitation can be processed.
 
 The user types their password and clicks the "Continue" button. Additional authentication options may be possible depending on the configuration of the XDI Auth Service. A cookie can be set to omit this step in subsequent flows.
 
