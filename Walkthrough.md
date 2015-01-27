@@ -2,7 +2,7 @@ This is a description and walkthrough for the XDI Cloud Card Viewer.
 
 ## Scenario
 
-This web application displays XDI Cloud Cards, which may include public or private data. In order to access the private data, a "connection invitation" from an authorizing authority (AA) to a requesting authority (RA) is issued. This happens via an "XDI Connect" button on the Cloud Card.
+This web application displays XDI Cloud Cards, which may include public and/or private data. In order to access the private data, a "connection invitation" from an authorizing authority (AA) to a requesting authority (RA) is issued. This happens via an "XDI Connect" button on the Cloud Card.
 
 	RA: =markus / [=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24
 	AA: =andrepm / [=]!:uuid:37d37c44-5551-46f3-9264-e4dd2ebbbf97
