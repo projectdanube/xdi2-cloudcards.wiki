@@ -135,7 +135,7 @@ This constitutes the end of the XDI Connect flow.
 
 ***
 
-**Step 8:** After completing the XDI Connect flow, the AA may log in to their [Cloud Manager](https://cloud-manager.xdi2.org/) and view the XDI link contract that has been instantiated.
+**Step 8:** After completing the XDI Connect flow, the AA may log in to their [Cloud Manager](https://cloud-manager.xdi2.org/) ([source](https://github.com/projectdanube/xdi2-manager)) and view the XDI link contract that has been instantiated.
 
 [![](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_8.png)](http://projectdanube.github.io/xdi2-cloudcards/shot_cloudcards_8.png)
 
